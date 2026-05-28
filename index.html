@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum Vitae - Jenny Ureña</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+      background:#e9edf2;
+      padding:30px;
+    }
+
+    .cv{
+      max-width:1150px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:34% 66%;
+      background:#ffffff;
+      border-radius:14px;
+      overflow:hidden;
+      box-shadow:0 8px 25px rgba(0,0,0,0.10);
+    }
+
+    /* PANEL IZQUIERDO */
+
+    .left{
+      background:linear-gradient(180deg,#1f2937,#111827);
+      color:white;
+      padding:40px 30px;
+    }
+
+    .photo{
+      text-align:center;
+      margin-bottom:35px;
+    }
+
+    .photo img{
+      width:220px;
+      height:220px;
+      border-radius:50%;
+      object-fit:cover;
+      border:5px solid rgba(255,255,255,0.2);
+    }
+
+    .section{
+      margin-bottom:35px;
+    }
+
+    .section h2{
+      font-size:19px;
+      font-weight:600;
+      margin-bottom:15px;
+      color:#d1d5db;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      border-bottom:2px solid rgba(255,255,255,0.2);
+      padding-bottom:10px;
+    }
+
+    .section p{
+      font-size:15px;
+      line-height:1.8;
+      color:#f3f4f6;
+    }
+
+    .contact p{
+      margin-bottom:12px;
+      color:#f9fafb;
+      font-size:15px;
+    }
+
+    .skills ul{
+      list-style:none;
+    }
+
+    .skills li{
+      margin-bottom:12px;
+      padding:10px 14px;
+      background:rgba(255,255,255,0.08);
+      border-radius:8px;
+      font-size:14px;
+    }
+
+    /* PANEL DERECHO */
+
+    .right{
+      padding:50px;
+      background:#ffffff;
+    }
+
+    .name{
+      margin-bottom:45px;
+    }
+
+    .name h1{
+      font-size:52px;
+      color:#111827;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+
+    .name h3{
+      font-size:24px;
+      color:#4b5563;
+      font-weight:500;
+    }
+
+    .timeline{
+      position:relative;
+      padding-left:30px;
+      border-left:3px solid #d1d5db;
+    }
+
+    .item{
+      position:relative;
+      margin-bottom:45px;
+    }
+
+    .item::before{
+      content:'';
+      position:absolute;
+      left:-39px;
+      top:5px;
+      width:16px;
+      height:16px;
+      background:#2563eb;
+      border-radius:50%;
+      border:4px solid white;
+      box-shadow:0 0 0 2px #2563eb;
+    }
+
+    .item h2{
+      font-size:26px;
+      color:#111827;
+      margin-bottom:10px;
+      font-weight:700;
+    }
+
+    .item h3{
+      font-size:18px;
+      color:#2563eb;
+      margin-bottom:15px;
+      font-weight:600;
+    }
+
+    .item p{
+      color:#4b5563;
+      font-size:15px;
+      line-height:1.8;
+    }
+
+    .item ul{
+      margin-top:15px;
+      padding-left:20px;
+    }
+
+    .item li{
+      margin-bottom:10px;
+      color:#374151;
+      line-height:1.6;
+    }
+
+    .education,
+    .references{
+      margin-top:45px;
+    }
+
+    .education h2,
+    .references h2{
+      font-size:30px;
+      color:#111827;
+      margin-bottom:25px;
+      font-weight:700;
+    }
+
+    .edu,
+    .ref{
+      margin-bottom:20px;
+      padding:18px;
+      border-radius:10px;
+      background:#f9fafb;
+      border-left:5px solid #2563eb;
+    }
+
+    .edu h3,
+    .ref h3{
+      font-size:19px;
+      color:#111827;
+      margin-bottom:6px;
+    }
+
+    .edu p,
+    .ref p{
+      color:#4b5563;
+      font-size:15px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px){
+
+      .cv{
+        grid-template-columns:1fr;
+      }
+
+      .right{
+        padding:35px;
+      }
+
+      .name h1{
+        font-size:40px;
+      }
+
+      .name h3{
+        font-size:20px;
+      }
+
+      .photo img{
+        width:180px;
+        height:180px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="cv">
+
+    <!-- IZQUIERDA -->
+    <div class="left">
+
+      <div class="photo">
+        <img src="jenny.png" alt="Jenny Ureña">
+      </div>
+
+      <div class="section">
+
+        <h2>Perfil Profesional</h2>
+
+        <p>
+          Licenciada en Psicología Clínica graduada en 2025 de la
+          Universidad Dominicana O&M, con experiencia en asesoría
+          inmobiliaria y gestión comercial independiente. Profesional
+          orientada al bienestar emocional, atención al cliente y
+          desarrollo humano, destacándose por su empatía,
+          responsabilidad y habilidades de comunicación.
+        </p>
+
+      </div>
+
+      <div class="section contact">
+
+        <h2>Contacto</h2>
+
+        <p>📧 jennyurena@email.com</p>
+        <p>📞 (809) 906-1564</p>
+        <p>📞 (809) 567-0408</p>
+        <p>📍 Santo Domingo, República Dominicana</p>
+
+      </div>
+
+      <div class="section skills">
+
+        <h2>Habilidades</h2>
+
+        <ul>
+          <li>Evaluación Psicológica</li>
+          <li>Terapia Clínica</li>
+          <li>Manejo Emocional</li>
+          <li>Comunicación Efectiva</li>
+          <li>Trabajo en Equipo</li>
+          <li>Empatía Profesional</li>
+          <li>Resolución de Conflictos</li>
+          <li>Orientación Terapéutica</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- DERECHA -->
+    <div class="right">
+
+      <div class="name">
+        <h1>Jenny Ureña</h1>
+        <h3>Licenciada en Psicología Clínica</h3>
+      </div>
+
+      <div class="timeline">
+
+        <div class="item">
+
+          <h2>Experiencia Profesional</h2>
+
+          <h3>Asesora Inmobiliaria</h3>
+
+          <p>
+            Experiencia en asesoría inmobiliaria,
+            gestión de propiedades y atención personalizada
+            al cliente.
+          </p>
+
+          <ul>
+            <li>Orientación y seguimiento de clientes.</li>
+            <li>Gestión de ventas inmobiliarias.</li>
+            <li>Negociación comercial.</li>
+            <li>Promoción de propiedades.</li>
+          </ul>
+
+        </div>
+
+        <div class="item">
+
+          <h2>Comercial Independiente</h2>
+
+          <p>
+            Desarrollo de actividades comerciales independientes,
+            fortaleciendo habilidades de liderazgo,
+            ventas y servicio al cliente.
+          </p>
+
+          <ul>
+            <li>Administración comercial.</li>
+            <li>Captación de clientes.</li>
+            <li>Gestión de ventas.</li>
+            <li>Atención personalizada.</li>
+          </ul>
+
+        </div>
+
+        <div class="item">
+
+          <h2>Cursos y Capacitación</h2>
+
+          <ul>
+            <li>Terapia Cognitivo Conductual</li>
+            <li>Manejo de Ansiedad y Estrés</li>
+            <li>Psicología Infantil</li>
+            <li>Intervención en Crisis</li>
+            <li>Inteligencia Emocional</li>
+            <li>Comunicación Terapéutica</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="education">
+
+        <h2>Educación</h2>
+
+        <div class="edu">
+
+          <h3>2025 | Licenciatura en Psicología Clínica</h3>
+
+          <p>Universidad Dominicana O&M</p>
+
+        </div>
+
+      </div>
+
+      <div class="references">
+
+        <h2>Referencias</h2>
+
+        <div class="ref">
+          <h3>Ing. Angel Matos</h3>
+          <p>📞 809-779-4378</p>
+        </div>
+
+        <div class="ref">
+          <h3>Lic. Carolina Bernal</h3>
+          <p>📞 809-998-3564</p>
+        </div>
+
+        <div class="ref">
+          <h3>Tec. Francisco Matos</h3>
+          <p>📞 809-899-7739</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
